@@ -1,5 +1,5 @@
 <?php
-class Controller{
+class UsuarioController{
 
     public $model;
     public $view;
@@ -12,7 +12,7 @@ class Controller{
         $conexion =  Usuario::connect();
     }
     
-    public function index(): void{
+    public function inicio(): void{
         $usuarios = usuario::consultarTodo();
         require_once $this->view;
     }
